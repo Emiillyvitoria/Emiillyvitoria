@@ -1,7 +1,7 @@
 # 🌟 Olá, eu sou Emilly Vitória!
 **`Desenvolvedora Full Stack`**
 
-Me chamo Emilly Vitória, tenho 19 anos e sou natural do Ceará. Concluí o ensino médio no **IFCE** com o curso técnico em **Informática para Internet** e atualmente curso **Redes de Computadores**. Sou apaixonada por tecnologia e estou construindo um portfólio com projetos reais que unem desenvolvimento web, APIs e infraestrutura.
+Me chamo Emilly Vitória, tenho 20 anos e sou natural do Ceará. Concluí o ensino médio no **IFCE** com o curso técnico em **Informática para Internet** e atualmente curso **Redes de Computadores**. Sou apaixonada por tecnologia e estou construindo um portfólio com projetos reais que unem desenvolvimento web, APIs e infraestrutura.
 
 ---
 
@@ -52,9 +52,9 @@ Me chamo Emilly Vitória, tenho 19 anos e sou natural do Ceará. Concluí o ensi
 </p>
 
 <p align="left">
-  <img
-    height="170"
-    alt="GitHub Streak"
-    src="https://streak-stats.demolab.com?user=Emiillyvitoria&theme=tokyonight&hide_border=true&locale=pt_BR"
-  />
+ <img
+  height="170"
+  alt="GitHub Streak"
+  src="https://streak-stats.demolab.com/?user=Emiillyvitoria&theme=tokyonight&hide_border=true"
+/>
 </p>
